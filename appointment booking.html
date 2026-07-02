@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Appointment | LAMPCAD Engineering Systems Ltd</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>LAMPCAD</h2>
+<p>Engineering Systems Ltd</p>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="appointment.html">Appointment</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<a href="index.html" class="btn">Home</a>
+
+</header>
+
+<section class="appointment">
+
+<h2>Book an Appointment</h2>
+
+<p>
+Fill in the form below and our team will contact you shortly.
+</p>
+
+<form action="php/book.php" method="POST">
+<ul>
+<li> <input
+type="text"
+name="fullname"
+placeholder="Full Name"
+required>
+
+<li> <input
+type="email"
+name="email"
+placeholder="Email Address"
+required>
+
+<li> <input
+type="tel"
+name="phone"
+placeholder="Phone Number"
+required>
+
+<li> <input
+type="text"
+name="company"
+placeholder="Company Name (Optional)">
+
+<li> <input
+type="text"
+name="address"
+placeholder="Home / Office Address"
+required>
+
+<li> <select name="service" required>
+
+<option value="">Select Service</option>
+
+<option>Electrical Installation</option>
+
+<option>Engineering Consultancy</option>
+
+<option>Maintenance</option>
+
+<option>Solar Installation</option>
+
+<option>Industrial Automation</option>
+
+<option>Engineering Procurement</option>
+
+<option>General Engineering Contract</option>
+
+</select>
+
+<li> <input
+type="date"
+name="date"
+required>
+
+<li> <input
+type="time"
+name="time"
+required>
+
+<li> <textarea
+name="message"
+rows="6"
+placeholder="Additional Information"></textarea>
+
+<button type="submit" class="btn">
+<a href="succesful.html"
+<li> Book Appointment
+
+</button>
+</ul>
+
+</form>
+<form id="appointmentForm">
+
+    <!-- All your input fields -->
+
+    <button type="submit" class="appointment-btn">
+        Book Appointment
+    </button>
+
+</form>
+
+<!-- Paste this directly below the form -->
+<div id="successMessage" class="success-message">
+    ✅ Appointment Successfully Booked!<br><br>
+
+    Thank you for choosing <strong>LAMPCAD Engineering Systems Ltd.</strong><br>
+
+    We have received your appointment request and will contact you shortly to confirm your appointment.
+</div>
+
+</section>
+
+<footer>
+
+<h2>LAMPCAD Engineering Systems Ltd</h2>
+
+<p>Engineering Excellence Through Innovation</p>
+
+<p>📍 Abuja, Nigeria</p>
+
+<p>📞 09064866665</p>
+
+<p>📧 donaldluke09@gmail.com</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
+<!-- Book Appointment Section -->
+<section id="appointment">
+
+   
+
+</section>
